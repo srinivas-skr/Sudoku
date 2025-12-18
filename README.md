@@ -1,6 +1,6 @@
 # 🧩 Sudoku for Android
 
-A sleek, open-source Sudoku game built for Android. This project is designed to be a perfect starting point for freshers and students to learn Android development and open-source contributions.
+A sleek, open-source Sudoku game built for Android. I am a fresher and created this project to learn Android development and improve my skills.
 
 ---
 
