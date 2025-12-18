@@ -17,7 +17,7 @@ A sleek, open-source Sudoku game built for Android. This project is designed to 
 - **Custom Files**: Support for `.sudoku` game files.
 - **Beginner Friendly**: Clean code structure that's easy to understand.
 
-## � Screenshots
+## 📸 Screenshots
 
 <p align="center">
   <img src="readme-res/1.png" width="200" />
@@ -25,7 +25,7 @@ A sleek, open-source Sudoku game built for Android. This project is designed to 
   <img src="readme-res/3.png" width="200" />
 </p>
 
-## �🛠 Prerequisites
+## 🛠 Prerequisites
 
 - [Android Studio](https://developer.android.com/studio) (Latest)
 - Java 11+
