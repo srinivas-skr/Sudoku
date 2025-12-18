@@ -1,6 +1,25 @@
+A detailed overview of the project:
+
+## Language
+This project is built using Java for Android, leveraging the Android SDK for native mobile development.
+
+## UI
+The user interface is designed to be modern and clean, providing an intuitive Sudoku board for easy interaction. Controls are simple, making it accessible for all users.
+
+## Features Implemented
+- Interactive Sudoku board for playing puzzles
+- Input validation to prevent invalid moves
+- (Add more features here as you implement them)
+
+## Logic
+The core logic uses manual algorithms and backtracking techniques for puzzle validation and solution checking. This ensures that the puzzles are solvable and user moves are validated in real-time.
+
+## Extra
+- (Add features like timer, difficulty selection, save/load game state, etc., as you implement them)
+
 # 🧩 Sudoku for Android
 
-A sleek, open-source Sudoku game built for Android. I am a fresher and created this project to learn Android development and improve my skills.
+A sleek, open-source Sudoku game built for Android. This project features a modern UI, interactive gameplay, and robust puzzle validation logic.
 
 ---
 
