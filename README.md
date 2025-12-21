@@ -25,7 +25,7 @@ A sleek, open-source Sudoku game built for Android. This project features a mode
 
 ## 🚀 Quick Start
 
-1.  **Clone it**: `git clone https://github.com/your-username/Sudoku.git`
+1.  **Clone it**: `git clone https://github.com/srinivas-skr/Sudoku.git`
 2.  **Open it**: Launch **Android Studio** and open the `Sudoku` folder.
 3.  **Run it**: Hit the **Run** button to see the app in action!
 
